@@ -1,109 +1,101 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0B&height=200&section=header&text=IAN%20MODDING&fontSize=55&fontColor=B8F900&fontAlignY=40&desc=3D%20CREATION%20%20/%20%20FS25%20%20/%20%20WEB%20DEVELOPMENT&descSize=13&descColor=AAAAAA&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,60:121212,100:2A3800&height=220&section=header&text=IAN%20MODDING&fontSize=60&fontColor=B8F900&fontAlignY=38&animation=fadeIn&desc=3D%20CREATION%20%E2%80%A2%20FS25%20%E2%80%A2%20WEB%20DEVELOPMENT&descSize=14&descColor=9A9A9A&descAlignY=58" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=B8F900&center=true&vCenter=true&width=520&lines=Criatividade+que+ganha+forma.;Modelagem+3D+%2B+texturas+PBR;Mods+para+Farming+Simulator+25;Sites+com+identidade+visual" />
 
-# Criatividade que ganha forma.
+<br/><br/>
 
-Desenvolvimento 3D, mods para Farming Simulator 25 e criação de sites.
-
-<a href="https://ianmodding.vercel.app/"><img src="https://img.shields.io/badge/MEU%20PORTFÓLIO-B8F900?style=for-the-badge&logo=vercel&logoColor=0B0B0B" /></a>
-<a href="https://ianmodding.site"><img src="https://img.shields.io/badge/WEBSITE-171717?style=for-the-badge&logo=googlechrome&logoColor=B8F900" /></a>
+<a href="https://ianmodding.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-B8F900?style=for-the-badge&logo=vercel&logoColor=0B0B0B" /></a>
+<a href="https://ianmodding.site"><img src="https://img.shields.io/badge/Website-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=B8F900" /></a>
 
 </div>
 
----
+<br/>
 
-## Sobre mim
+## `>` sobre mim
 
-Sou Ian, criador por trás da **Ian Modding**.
+Sou **Ian**, criador por trás da **Ian Modding**.  
+Modelo estruturas 3D para o **Farming Simulator 25** e desenvolvo **sites** — transformando ideias em projetos reais, com criatividade, tecnologia e atenção aos detalhes.
 
-Trabalho com modelagem 3D de estruturas para o Farming Simulator 25 e desenvolvimento de sites. Gosto de transformar ideias em projetos reais, combinando criatividade, tecnologia e atenção aos detalhes.
+```yaml
+nome:    Ian
+marca:   Ian Modding
+foco:    [Modelagem 3D, Farming Simulator 25, Desenvolvimento Web]
+agora:   evoluindo a marca e criando projetos cada vez melhores
+lema:    "Criatividade que ganha forma."
+```
 
-Meu objetivo é continuar evoluindo, criando projetos cada vez melhores e construindo minha identidade no mundo 3D e digital.
-
-## O que eu faço
+## `>` o que eu faço
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://img.shields.io/badge/01-B8F900?style=flat-square&labelColor=0B0B0B" />
-
-**Modelagem 3D**
-
-Criação de estruturas e assets personalizados, com foco em qualidade visual, texturas e integração no jogo.
+#### `01` &nbsp; Modelagem 3D
+Estruturas e assets personalizados, com foco em qualidade visual, texturas PBR e integração no jogo.
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://img.shields.io/badge/02-B8F900?style=flat-square&labelColor=0B0B0B" />
-
-**Farming Simulator 25**
-
-Desenvolvimento de mods e projetos personalizados para a comunidade do Farming Simulator.
+#### `02` &nbsp; Farming Simulator 25
+Mods e projetos personalizados feitos para a comunidade do FS25.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://img.shields.io/badge/03-B8F900?style=flat-square&labelColor=0B0B0B" />
-
-**Desenvolvimento Web**
-
-Criação de sites e experiências digitais com foco em design, funcionalidade e identidade visual.
+#### `03` &nbsp; Desenvolvimento Web
+Sites e experiências digitais com foco em design, funcionalidade e identidade visual.
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://img.shields.io/badge/04-B8F900?style=flat-square&labelColor=0B0B0B" />
-
-**Projetos autorais**
-
-Desenvolvimento de ideias próprias e evolução constante da marca Ian Modding.
+#### `04` &nbsp; Projetos autorais
+Ideias próprias e evolução constante da marca Ian Modding.
 
 </td>
 </tr>
 </table>
 
-## Projetos em destaque
+## `>` projetos em destaque
 
-**3D ASSETS**  
-Estruturas e modelos personalizados desenvolvidos para o Farming Simulator 25.
+| Projeto | Descrição |
+| :-- | :-- |
+| **3D Assets** | Estruturas e modelos personalizados para o Farming Simulator 25. |
+| **Web Projects** | Sites desenvolvidos com foco em apresentação visual e experiência do usuário. |
 
-**WEB PROJECTS**  
-Sites e projetos digitais desenvolvidos com foco em apresentação visual e experiência do usuário.
-
-## Ferramentas
+## `>` stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=blender,html,css,js,ts,nodejs,git,github&theme=dark" />
+
+<img src="https://skillicons.dev/icons?i=blender,html,css,js,ts,nodejs,git,github,vercel&theme=dark&perline=9" />
+
+<br/><br/>
+
+![Blender](https://img.shields.io/badge/Blender-0B0B0B?style=flat-square&logo=blender&logoColor=B8F900)
+![GIANTS Editor](https://img.shields.io/badge/GIANTS%20Editor-0B0B0B?style=flat-square&logoColor=B8F900)
+![PBR](https://img.shields.io/badge/PBR%20Texturing-0B0B0B?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B0B0B?style=flat-square&logo=typescript&logoColor=B8F900)
+![Vercel](https://img.shields.io/badge/Vercel-0B0B0B?style=flat-square&logo=vercel&logoColor=B8F900)
+
 </div>
-
-<div align="center">
-
-<sub>BLENDER · GIANTS EDITOR · PBR · HTML · CSS · JAVASCRIPT · TYPESCRIPT</sub>
-
-</div>
-
----
-
-<div align="center">
-
-### VAMOS CRIAR ALGO INCRÍVEL.
-
-Conheça meu trabalho e acompanhe meus projetos.
 
 <br/>
 
-<a href="https://ianmodding.vercel.app/"><img src="https://img.shields.io/badge/EXPLORAR%20PORTFÓLIO-B8F900?style=for-the-badge&logo=vercel&logoColor=0B0B0B" /></a>
+<div align="center">
+
+### Vamos criar algo incrível.
+
+Conheça meu trabalho e acompanhe meus projetos.
+
+<a href="https://ianmodding.vercel.app/"><img src="https://img.shields.io/badge/Explorar%20portf%C3%B3lio%20%E2%86%92-B8F900?style=for-the-badge&logoColor=0B0B0B" /></a>
 
 <br/><br/>
 
 <sub>IAN MODDING © 2026</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B0B0B&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2A3800,40:121212,100:0B0B0B&height=110&section=footer" />
 
 </div>
