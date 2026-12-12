@@ -19,6 +19,7 @@ jobs:
           github_user_name: ianmodding
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#B8F900&color_dots=#161616,#2A3800,#4F6B00,#7FA600,#B8F900
+            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#0B0B0B&color_dots=#EBEDF0,#E4F7B0,#C9F04D,#8DBB00,#5E7D00
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
